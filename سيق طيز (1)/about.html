@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me | SAIF YOUSEF Al-Darabee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #c58a45;
+      --gold-soft: #d8a56a;
+      --bg: #0a0a0a;
+      --text: #f5f0ea;
+      --line: rgba(197, 138, 69, 0.65);
+      --card: rgba(255,255,255,0.04);
+      --shadow: 0 14px 40px rgba(0,0,0,0.45);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top, rgba(197,138,69,0.08), transparent 28%),
+        linear-gradient(180deg, #050505 0%, #0d0d0d 45%, #090909 100%);
+    }
+
+    .container {
+      width: min(1000px, 92%);
+      margin: auto;
+    }
+
+    .top-title {
+      text-align: center;
+      padding: 28px 10px 18px;
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.8rem, 5vw, 3.7rem);
+      color: var(--gold-soft);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 70px 0 25px;
+    }
+
+    .hero h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2rem, 5vw, 4rem);
+      color: var(--gold-soft);
+      margin-bottom: 14px;
+      letter-spacing: 2px;
+    }
+
+    .hero p {
+      max-width: 740px;
+      margin: auto;
+      line-height: 1.9;
+      color: #f2e7dc;
+    }
+
+    .about-card {
+      margin: 35px auto 55px;
+      background: var(--card);
+      border: 1px solid rgba(197,138,69,0.30);
+      border-radius: 26px;
+      box-shadow: var(--shadow);
+      padding: 34px 28px;
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 20px 16px;
+      border-bottom: 1px solid rgba(197,138,69,0.18);
+    }
+
+    .row:last-child {
+      border-bottom: none;
+    }
+
+    .icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: rgba(197,138,69,0.08);
+      border: 1px solid rgba(197,138,69,0.38);
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .info h3 {
+      font-family: 'Cinzel', serif;
+      color: var(--gold-soft);
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+    }
+
+    .info p {
+      color: #f5ede6;
+      line-height: 1.8;
+      font-size: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      text-decoration: none;
+      color: white;
+      border: 1px solid var(--gold);
+      border-radius: 999px;
+      background: linear-gradient(180deg, rgba(197,138,69,0.16), rgba(0,0,0,0.28));
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(197,138,69,0.18);
+    }
+
+    .back {
+      text-align: center;
+      padding-bottom: 45px;
+    }
+
+    @media (max-width: 700px) {
+      .row {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="top-title">SAIF YOUSEF Al-Darabee</header>
+
+  <section class="hero container">
+    <h1>About Me</h1>
+    <p>
+      A short introduction about who I am, where I live, and what I study, presented in a premium and clean design.
+    </p>
+  </section>
+
+  <section class="container">
+    <div class="about-card">
+      <div class="row">
+        <div class="icon">📿</div>
+        <div class="info">
+          <h3>My Name</h3>
+          <p>My name is Saif Yousef</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="icon">📍</div>
+        <div class="info">
+          <h3>Location</h3>
+          <p>I live in AL Kara _Amman</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="icon">🧑‍💻</div>
+        <div class="info">
+          <h3>My Major</h3>
+          <p>My major is Information Technology (IT)</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="icon">🎈</div>
+        <div class="info">
+          <h3>Date Of Birth</h3>
+          <p>12 / 7 / 2009</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="back container">
+    <a class="btn" href="index.html">Back To Home</a>
+  </div>
+</body>
+</html>

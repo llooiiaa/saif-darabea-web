@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Me | SAIF YOUSEF Al-Darabee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #c58a45;
+      --gold-soft: #d8a56a;
+      --bg: #0a0a0a;
+      --text: #f5f0ea;
+      --line: rgba(197, 138, 69, 0.65);
+      --card: rgba(255,255,255,0.04);
+      --shadow: 0 14px 40px rgba(0,0,0,0.45);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top, rgba(197,138,69,0.08), transparent 28%),
+        linear-gradient(180deg, #050505 0%, #0d0d0d 45%, #090909 100%);
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: auto;
+    }
+
+    .top-title {
+      text-align: center;
+      padding: 28px 10px 18px;
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.8rem, 5vw, 3.7rem);
+      color: var(--gold-soft);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero {
+      padding: 70px 0 30px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2rem, 5vw, 4rem);
+      color: var(--gold-soft);
+      margin-bottom: 14px;
+      letter-spacing: 2px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.9;
+      color: #f2e7dc;
+      font-size: 1.02rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      padding: 30px 0 60px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(197,138,69,0.28);
+      border-radius: 20px;
+      padding: 30px 24px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      transition: 0.35s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: var(--gold-soft);
+      box-shadow: 0 16px 35px rgba(197,138,69,0.15);
+    }
+
+    .icon {
+      width: 78px;
+      height: 78px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(197,138,69,0.45);
+      background: rgba(197,138,69,0.08);
+      font-size: 1.7rem;
+    }
+
+    .card h2 {
+      font-family: 'Cinzel', serif;
+      color: var(--gold-soft);
+      font-size: 1.3rem;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #f0e8df;
+      line-height: 1.8;
+      margin-bottom: 22px;
+      min-height: 58px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      text-decoration: none;
+      color: white;
+      border: 1px solid var(--gold);
+      border-radius: 999px;
+      background: linear-gradient(180deg, rgba(197,138,69,0.16), rgba(0,0,0,0.28));
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(197,138,69,0.18);
+    }
+
+    .back {
+      text-align: center;
+      padding-bottom: 45px;
+    }
+
+    @media (max-width: 900px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="top-title">SAIF YOUSEF Al-Darabee</header>
+
+  <section class="hero container">
+    <h1>Contact Me</h1>
+    <p>
+      Reach me through my official social accounts. Choose the platform you prefer and connect with me directly.
+    </p>
+  </section>
+
+  <section class="container cards">
+    <div class="card">
+      <div class="icon">📸</div>
+      <h2>Instagram</h2>
+      <p>Follow my profile and stay connected through Instagram.</p>
+      <a class="btn" href="https://www.instagram.com/saif_4arabee?igsh=MW5hdDhhd3NqZHIwMA%3D%3D&utm_source=qr" target="_blank">Open Instagram</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">👻</div>
+      <h2>Snapchat</h2>
+      <p>Add me on Snapchat and view my updates and stories.</p>
+      <a class="btn" href="https://www.snapchat.com/@saif_4arabee1?invite_id=n8iS1Tw_&locale=en_JO&share_id=byaA3zVmQ-SzL_YsUDmdoQ&sid=3bef4e7057a3458780586eaa342aa226" target="_blank">Open Snapchat</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">💬</div>
+      <h2>WhatsApp</h2>
+      <p>Send me a message directly on WhatsApp anytime.</p>
+      <a class="btn" href="https://wa.me/962796372656" target="_blank">Open WhatsApp</a>
+    </div>
+  </section>
+
+  <div class="back container">
+    <a class="btn" href="index.html">Back To Home</a>
+  </div>
+</body>
+</html>
